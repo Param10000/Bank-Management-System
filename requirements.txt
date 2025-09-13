@@ -1,0 +1,23 @@
+# Bank Management System Dependencies
+# Core dependencies for the Streamlit web interface
+streamlit>=1.28.0
+
+# Data visualization and analysis
+plotly>=5.15.0
+pandas>=2.0.0
+
+# Optional: Cross-platform file locking for Windows compatibility
+# Uncomment the line below if you need file locking on Windows
+# filelock>=3.12.0
+
+# Standard library modules (included with Python)
+# These are already available and don't need installation:
+# - json (data persistence)
+# - hashlib (PIN hashing with SHA-256)  
+# - datetime (timestamp handling)
+# - pathlib (file path operations)
+# - random (account number generation)
+# - string (character sets for account generation)
+# - re (email validation regex)
+# - os (operating system interface)
+# - fcntl (Unix file locking - not available on Windows)

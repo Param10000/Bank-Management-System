@@ -1,0 +1,59 @@
+[
+    {
+        "name": "akarsh",
+        "age": 23,
+        "email": "akarsh@gmail.com",
+        "pin": 1234,
+        "accountNo.": "1234",
+        "balance": 0
+    },
+    {
+        "name": "harsh patel",
+        "age": 24,
+        "email": "harsh@gmail.com",
+        "pin": 1342,
+        "accountNo.": "17eL0k@",
+        "balance": 1000
+    },
+    {
+        "name": "Akarsh vyas",
+        "age": 23,
+        "email": "akarsh@gmail.com",
+        "pin": 2345,
+        "accountNo.": "x2N@G46",
+        "balance": 0
+    },
+    {
+        "name": "User1",
+        "age": 22,
+        "email": "user1@mail.com",
+        "pin": 1234,
+        "accountNo.": "OS^68E7",
+        "balance": 0
+    },
+    {
+        "name": "John Doe",
+        "age": 25,
+        "email": "john@example.com",
+        "pin": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+        "accountNo.": "U227DQ!",
+        "balance": 400,
+        "created_at": "2025-09-13T19:14:12.678437",
+        "transactions": [
+            {
+                "type": "deposit",
+                "amount": 500,
+                "balance_after": 500,
+                "timestamp": "2025-09-13T19:14:12.698468",
+                "description": "Deposited $500"
+            },
+            {
+                "type": "withdrawal",
+                "amount": 100,
+                "balance_after": 400,
+                "timestamp": "2025-09-13T19:14:12.719486",
+                "description": "Withdrew $100"
+            }
+        ]
+    }
+]

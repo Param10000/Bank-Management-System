@@ -1,26 +1,82 @@
 [
     {
-        "name": "akarsh",
+        "name": "user2",
         "age": 23,
-        "email": "akarsh@gmail.com",
-        "pin": 1234,
+        "email": "user2@mail.com",
+        "pin": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
         "accountNo.": "1234",
-        "balance": 0
+        "balance": 800,
+        "created_at": "2025-09-13T19:14:40.134440",
+        "transactions": [
+            {
+                "type": "deposit",
+                "amount": 1000,
+                "balance_after": 1000,
+                "timestamp": "2025-09-13T19:21:48.057410",
+                "description": "Deposited $1000"
+            },
+            {
+                "type": "withdrawal",
+                "amount": 200,
+                "balance_after": 800,
+                "timestamp": "2025-09-13T19:24:06.591217",
+                "description": "Withdrew $200"
+            }
+        ]
     },
     {
         "name": "harsh patel",
         "age": 24,
         "email": "harsh@gmail.com",
-        "pin": 1342,
+        "pin": "1c0e147e6071fdf6fbdad9b7add2ecac421cbb056ab74256ce78a910f97933bd",
         "accountNo.": "17eL0k@",
-        "balance": 1000
+        "balance": 1000,
+        "created_at": "2025-09-13T19:14:40.134440",
+        "transactions": []
     },
     {
         "name": "Akarsh vyas",
         "age": 23,
         "email": "akarsh@gmail.com",
-        "pin": 2345,
+        "pin": "38083c7ee9121e17401883566a148aa5c2e2d55dc53bc4a94a026517dbff3c6b",
         "accountNo.": "x2N@G46",
-        "balance": 0
+        "balance": 0,
+        "created_at": "2025-09-13T19:14:40.134440",
+        "transactions": []
+    },
+    {
+        "name": "User1",
+        "age": 22,
+        "email": "user1@mail.com",
+        "pin": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+        "accountNo.": "OS^68E7",
+        "balance": 0,
+        "created_at": "2025-09-13T19:14:40.134440",
+        "transactions": []
+    },
+    {
+        "name": "John Doe",
+        "age": 25,
+        "email": "john@example.com",
+        "pin": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+        "accountNo.": "U227DQ!",
+        "balance": 400,
+        "created_at": "2025-09-13T19:14:12.678437",
+        "transactions": [
+            {
+                "type": "deposit",
+                "amount": 500,
+                "balance_after": 500,
+                "timestamp": "2025-09-13T19:14:12.698468",
+                "description": "Deposited $500"
+            },
+            {
+                "type": "withdrawal",
+                "amount": 100,
+                "balance_after": 400,
+                "timestamp": "2025-09-13T19:14:12.719486",
+                "description": "Withdrew $100"
+            }
+        ]
     }
 ]

@@ -60,8 +60,8 @@ class Bank:
 
         userdata = [i for i in Bank.data if i['accountNo.'] == accnumber and i['pin'] == pin]
 
-        if userdata == False:
-            print("soory no data found")
+        if not userdata:
+            print("Sorry, no data found")
         
         else:
             amount = int(input("how much you want to depoit "))
@@ -80,13 +80,13 @@ class Bank:
 
         userdata = [i for i in Bank.data if i['accountNo.'] == accnumber and i['pin'] == pin]
 
-        if userdata == False:
-            print("soory no data found")
+        if not userdata:
+            print("Sorry, no data found")
         
         else:
             amount = int(input("how much you want to withdraw "))
-            if userdata[0]['balance']  < amount:
-                print("soory you dont have that much money")
+            if userdata[0]['balance'] < amount:
+                print("Sorry, you don't have that much money")
               
             else:
                 
@@ -96,14 +96,17 @@ class Bank:
 
 
     def showdetails(self):
-
         accnumber = input("please tell your account number ")
         pin = int(input("please tell your pin aswell "))
 
         userdata = [i for i in Bank.data if i['accountNo.'] == accnumber and i['pin'] == pin]
-        print("your information are \n\n\n")
-        for i in userdata[0]:
-            print(f"{i} : {userdata[0][i]}")
+        
+        if not userdata:
+            print("Sorry, no data found")
+        else:
+            print("your information are \n\n\n")
+            for i in userdata[0]:
+                print(f"{i} : {userdata[0][i]}")
 
 
 
@@ -113,8 +116,8 @@ class Bank:
 
         userdata = [i for i in Bank.data if i['accountNo.'] == accnumber and i['pin'] == pin]
 
-        if userdata == False:
-            print("no such user found ")
+        if not userdata:
+            print("Sorry, no such user found")
         
         else:
             print("you cannot change the age, account number, balance")
@@ -159,8 +162,8 @@ class Bank:
 
         userdata = [i for i in Bank.data if i['accountNo.'] == accnumber and i['pin'] == pin]
 
-        if userdata == False:
-            print("sorry no such data exist ")
+        if not userdata:
+            print("Sorry, no such data exists")
         else:
             check = input("press y if you actually want to delete the account or press n")
             if check == 'n' or check == "N":
@@ -185,18 +188,15 @@ check = int(input("tell your response :- "))
 
 if check == 1:
     user.Createaccount()
-
-if check == 2:
+elif check == 2:
     user.depositmoney()
-
-if check == 3:
+elif check == 3:
     user.withdrawmoney()
-
-if check == 4:
+elif check == 4:
     user.showdetails()
-
-if check == 5:
+elif check == 5:
     user.updatedetails()
-
-if check == 6:
+elif check == 6:
     user.Delete()
+else:
+    print("Invalid option. Please choose 1-6.")
